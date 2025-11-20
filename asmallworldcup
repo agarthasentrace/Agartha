@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Agartha Games</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #050b1a;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #111933;
+    }
+    h1 { margin: 0; }
+    .game-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      gap: 20px;
+    }
+    .game-card {
+      background: #1b2745;
+      padding: 16px;
+      border-radius: 10px;
+      width: 220px;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+    }
+    .game-card:hover {
+      outline: 2px solid #4fc3ff;
+    }
+    .game-title {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .tagline {
+      font-size: 13px;
